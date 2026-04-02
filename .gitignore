@@ -1,0 +1,4 @@
+go-dirhash
+*.exe
+*.log
+.DS_Store
